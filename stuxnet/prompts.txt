@@ -1,0 +1,48 @@
+S01 An engineer in a control room watching steady green screens while through the window behind him a centrifuge hall shakes.
+S02 A vast underground hall with endless rows of tall silver centrifuge cylinders in cascades, cold blue light.
+S03 Close-up cross-section of a spinning centrifuge rotor glowing, tiny vibration lines.
+S04 The concealed entrance of an underground facility carved into a desert mountain, aerial dusk view.
+S05 Silhouetted diplomats around a long tense negotiating table, a world map behind them.
+S06 A glowing uranium sphere in a lead container on a table, warm beige light.
+S07 A computer with a visible physical gap in its network cable, empty space between two plugs, glowing dotted line.
+S08 A hand holding a USB stick in a hallway outside a secure facility door, security cameras above.
+S09 A contractor's laptop and USB stick in a bag at a security checkpoint, guard glancing away.
+S10 A USB stick plugged into a computer, a glowing worm shape crawling out of the screen.
+S11 A tiny thin glowing thread of code compared to a huge industrial building behind it.
+S12 Four glowing keys lying on a table in front of a vault door, each a different shape.
+S13 A forged certificate stamp glowing on a software package, a counterfeit seal.
+S14 A generic industrial PLC controller box with blinking lights mounted in a factory panel.
+S15 A worm shape sniffing along rows of factory machines, ignoring all but one marked by a red target reticle.
+S16 A control panel with steady normal green readouts while motors behind the glass spin out of control.
+S17 A centrifuge spinning too fast, cracks forming, vibration blur, red glow.
+S18 Broken centrifuge pieces on a floor, an engineer crouching puzzled, picking one up.
+S19 Engineers scratching their heads at a console, stacks of replacement parts around.
+S20 A cart wheeling out damaged centrifuges, a hall with visible gaps in the rows.
+S21 Inspectors with clipboards walking down a centrifuge hall, cold light.
+S22 A small office in a Belarus-style city, an engineer staring at a rebooting computer with a blue screen, night.
+S23 A lone researcher at a desk at night with a magnifying glass over lines of code on a monitor.
+S24 A security research lab where several analysts study code on a large wall screen.
+S25 A world map with glowing red dots spreading out of one country, thinning elsewhere.
+S26 A consultant in front of a plant diagram connecting the dots with sticky notes and strings.
+S27 A puzzle of centrifuge parts and code fragments, the final piece being placed.
+S28 A shadowy government building at night with a glowing map room visible through the windows, covert meeting.
+S29 Two silhouettes shaking hands over a world map in a dim room, covert.
+S30 A silhouette of a president signing a folder with a seal under a desk lamp, no text.
+S31 A bug-shaped program crawling out of a laptop through an open window into the night city.
+S32 A reporter at a laptop surrounded by documents, thin light through blinds, no readable text.
+S33 Two national silhouettes with a big question mark between them, mist.
+S34 A bomb with a circuit-board fuse and a glowing wire.
+S35 A power-grid transformer yard with a glowing virus tendril creeping up it.
+S36 A water plant and a power plant silhouette connected by glowing lines, threatened.
+S37 Many slightly different copies of a worm shape spreading across a dark dashboard.
+S38 A rocket on one side and a computer screen on the other, face to face, a new kind of weapon.
+S39 A factory interior under red alert light, a worker looking up at warning lamps.
+S40 A USB stick lying on the ground in a parking lot at dusk, tempting, a hand reaching.
+S41 A hand hesitating above a USB port with a protective glowing shield in front.
+S42 A locked server room door with a physical key and a warning triangle.
+S43 A laptop installing a security update, a glowing progress ring.
+S44 A contractor scanning a badge at a gate while a guard double-checks his bag.
+S45 An air gap shown as a dotted line with a USB stick bridging it like a tiny bridge.
+S46 A timeline strip with glowing nodes from the past to the present, a worm icon growing along it.
+S47 A lone USB stick on a dark table, a faint ominous glow, shallow depth of field.
+S48 A world map at night with a thin red line crossing borders.

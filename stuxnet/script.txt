@@ -1,0 +1,144 @@
+# img | mode | callout | narration      (img = Flow prompt S01..S48; mode: s static, i push-in, o pull-out, p punch, c:cx,cy,z crop)
+S47 | i | | This virus was written to ignore almost every computer on Earth.
+S47 | c:.5,.5,1.5 | | It could sit on millions of machines and do absolutely nothing.
+S15 | i | | It was waiting for one very specific target.
+S02 | s | | And when it found it, it did not steal money. It did not steal secrets.
+S17 | i | | It made machines destroy themselves.
+S16 | s | | While showing the people watching that everything was fine.
+S28 | s | | Nobody has ever officially admitted building it. This is the story of Stuxnet.
+S01 | i | | Imagine you are an engineer in a control room, somewhere in Iran, in two thousand nine.
+S01 | c:.4,.5,1.5 | | Every screen is green. Every number is normal.
+S02 | s | | But in the hall below, machines keep breaking.
+S02 | c:.5,.6,1.4 | | Again, and again, and again.
+S19 | s | | You check the settings. You check the software. You check your own work.
+S19 | c:.5,.5,1.5 | | Nothing is wrong. And yet the machines keep dying.
+S04 | i | | The place is called Natanz, a uranium enrichment plant, buried deep in the Iranian desert.
+S04 | c:.5,.6,1.4 | | Much of it was built underground, to survive an attack.
+S05 | s | | Western governments feared Iran's program could lead to nuclear weapons. Iran said it was peaceful.
+S05 | c:.5,.5,1.4 | | The argument had gone on for years, and diplomacy was going nowhere.
+S28 | i | | So what were the options?
+S28 | c:.5,.5,1.5 | | Bomb the plant, and risk a regional war. Or do nothing, and watch the program grow.
+S29 | s | | According to later reporting, American officials wanted a third path.
+S29 | c:.5,.5,1.5 | | Something quiet. Something that could not be traced back to anyone.
+S02 | i | | Inside the plant, thousands of tall metal cylinders called centrifuges spin uranium gas at enormous speed.
+S03 | s | | The faster and steadier they spin, the more they can enrich it.
+S03 | c:.5,.5,1.6 | | But spin them wrong, and they shake themselves to pieces.
+S02 | s | | They are linked together in groups called cascades, a hundred and sixty-four machines each.
+S02 | c:.3,.5,1.5 | | Thousands of them, running day and night, in a vast hall deep underground.
+S03 | i | | Each one is a tall, thin tube, spinning so fast that tiny imperfections matter.
+S03 | s | | It is delicate work, and engineers watch every number.
+S07 | i | AIR GAP | There was one more thing. The plant's computers were not connected to the internet.
+S07 | c:.5,.5,1.5 | | Security experts call this an air gap, a physical gap between the network and the outside world.
+S07 | s | | You cannot hack what you cannot reach.
+S08 | i | | So how do you reach it?
+S08 | c:.5,.5,1.5 | | With something a human carries through the front door.
+S09 | s | | A contractor. An engineer. A laptop. A USB stick.
+S10 | i | USB | Researchers believe that is how the worm got in.
+S10 | c:.5,.5,1.5 | | Plug in one infected stick, and it jumped to the computer.
+S10 | s | | Then it spread quietly from machine to machine inside the network.
+S10 | c:.3,.6,1.5 | | It copied itself to other computers, and to other USB sticks.
+S25 | s | | In total, it infected at least fourteen industrial sites across Iran.
+S11 | i | 500 KB | The whole thing was only about five hundred kilobytes.
+S11 | c:.5,.5,1.4 | | Smaller than a single photo on your phone.
+S12 | s | 4 ZERO-DAYS | But it was packed with four zero-day exploits.
+S12 | c:.5,.5,1.5 | | A zero-day is a secret flaw the software maker does not know about yet.
+S12 | s | | Criminals are lucky to find one. This worm carried four.
+S12 | i | | That alone told experts: this was not made by teenagers in a basement.
+S13 | s | | It was even signed with legitimate digital certificates.
+S13 | i | | Think of a certificate as a passport stamp for software.
+S13 | c:.5,.5,1.5 | | Stamps of trust that made Windows believe the code was safe.
+S13 | s | | Reports say those certificates were stolen from real companies.
+S14 | i | | And then it did something strange. It looked for a particular piece of industrial equipment.
+S14 | c:.5,.5,1.5 | | A Siemens controller, the small computers that run machines in factories.
+S15 | s | | The worm checked everything. The model. The setup. The exact configuration.
+S15 | c:.5,.5,1.5 | | If it did not match, the worm did nothing at all.
+S15 | s | | On millions of computers, it stayed asleep.
+S15 | i | | But at Natanz, everything matched.
+S17 | i | | Then it started to change how fast the centrifuges spun.
+S17 | c:.5,.5,1.5 | | A little faster. A little slower. Just enough to damage them over time.
+S16 | s | | And here is the clever part.
+S16 | c:.5,.5,1.5 | | While the machines were being pushed to their limits, the screens showed normal readings.
+S16 | s | | The worm recorded what normal looked like, and replayed it to the operators.
+S16 | i | | You have seen this trick in heist movies, where the thieves loop the security camera footage.
+S16 | c:.5,.5,1.5 | | Same idea. Only here, the guards were engineers, and the camera was their control screen.
+S19 | i | | The engineers were watching a movie of a healthy factory.
+S18 | s | | Meanwhile, the real machines were cracking.
+S19 | s | | So engineers did what anyone would do. They blamed themselves.
+S19 | c:.5,.5,1.5 | | They replaced parts, checked wiring, and tried again.
+S20 | i | | Then the same thing happened again.
+S21 | s | | Outside inspectors saw something odd too.
+S21 | c:.5,.5,1.5 | | Between late twenty-nine and early twenty-ten, Iran took about one thousand centrifuges out of service.
+S20 | s | 1,000 CENTRIFUGES | That is more than ten percent of the plant's installed machines.
+S20 | i | | Was it Stuxnet? Experts cannot be certain.
+S21 | s | | Ordinary breakage could explain some of it.
+S21 | s | | Centrifuges break in normal times too. Some failure is expected.
+S21 | c:.5,.5,1.5 | | But not this much, and not this fast.
+S21 | c:.4,.5,1.5 | | But Iran's own president later admitted a software attack hit a limited number of centrifuges.
+S21 | s | | Another Iranian official said the virus was caught before it caused real harm.
+S21 | c:.5,.5,1.4 | | Two statements that do not quite match each other.
+S02 | i | | And the timing fits too neatly to ignore.
+S22 | i | JUNE 2010 | Then, in June twenty-ten, something went wrong.
+S22 | c:.5,.5,1.5 | | The worm escaped.
+S22 | s | | A small security company in Belarus was called in to check some computers in Iran that kept rebooting.
+S23 | i | | They found something they had never seen before.
+S23 | c:.5,.5,1.5 | | A piece of code that should not exist.
+S31 | s | | Somehow, the worm had slipped out of Natanz and spread across the internet.
+S31 | c:.5,.5,1.5 | | Reportedly because of a programming error.
+S25 | i | | It reached computers in many countries.
+S25 | c:.5,.5,1.5 | | But most of the infections were in Iran.
+S25 | c:.7,.4,1.5 | | The worm was built so that outside its target, it would be harmless.
+S25 | s | | A weapon with a very small bullseye.
+S25 | s | | Everywhere else, it did nothing.
+S24 | i | | Security researchers around the world began to take it apart.
+S24 | c:.5,.5,1.5 | | Teams at Symantec and Kaspersky spent months reading the code.
+S24 | s | | The more they read, the more nervous they got.
+S26 | i | | A German industrial security expert named Ralph Langner worked out what it was aiming at.
+S26 | c:.5,.5,1.5 | | Not a bank. Not a website. A very specific industrial process.
+S27 | s | | The pieces clicked together, one by one.
+S27 | s | | Researchers later said it looked like the work of a large team with months of preparation.
+S27 | c:.3,.5,1.5 | | Maybe dozens of people, with inside knowledge of industrial equipment.
+S27 | c:.5,.5,1.6 | | Four zero-days. Stolen certificates. A target in Iran's nuclear program.
+S27 | i | | This was a weapon.
+S33 | s | | So who made it?
+S33 | c:.5,.5,1.5 | | The authors have never been officially identified.
+S28 | i | | But in twenty twelve, the New York Times reported on a secret program called Olympic Games.
+S28 | c:.5,.5,1.5 | | It said the program began under President Bush, and was sped up under President Obama.
+S29 | s | | The report said American officials worked with Israel.
+S29 | c:.5,.5,1.5 | | Neither government has officially confirmed it.
+S30 | s | | The United States has said it develops cyber weapons. It has not said it used one.
+S30 | c:.5,.5,1.5 | | So, officially, nobody built Stuxnet.
+S34 | i | | But the world did learn something that day.
+S34 | c:.5,.5,1.5 | | Code could now break physical things.
+S38 | s | | Before Stuxnet, a computer virus could erase files, or steal money.
+S38 | c:.5,.5,1.5 | | After Stuxnet, a computer virus could ruin machines.
+S35 | i | | Power plants. Water systems. Factories. Pipelines.
+S35 | c:.5,.5,1.5 | | All of them run on the same kind of controllers.
+S36 | s | | And all of them suddenly looked like possible targets.
+S37 | i | | Stuxnet had relatives too.
+S37 | c:.5,.5,1.5 | | Researchers found other advanced spyware, with names like Duqu and Flame, that seemed to come from the same world.
+S37 | s | | Once one country showed it was possible, others noticed.
+S37 | i | | And criminals noticed too.
+S37 | c:.5,.5,1.5 | | Within weeks, ordinary malware reportedly started using the same Windows shortcut flaw.
+S37 | s | | A state weapon, copied and reused by people who only wanted money.
+S39 | i | | And the lesson was not only about nations.
+S39 | c:.5,.5,1.5 | | It was about air gaps.
+S39 | s | | Hospitals. Factories. Ports. Many of them were built decades ago, to be reliable, not to be secure.
+S45 | s | | The one defense everyone trusted turned out to have a hole in it.
+S45 | c:.5,.5,1.5 | | A person with a USB stick.
+S40 | i | | You have probably done it yourself. Found a USB stick, and wondered what was on it.
+S40 | c:.5,.5,1.5 | | Security tests have shown that many people will plug it in.
+S41 | s | | So here is the simple rule.
+S41 | c:.5,.5,1.5 | | Never plug in a USB stick you do not know and trust.
+S43 | i | | Keep your computer and software updated, so old flaws get fixed.
+S42 | s | | If you work in industry, keep control systems separate from office networks.
+S44 | s | | Check who has access, and what they carry in.
+S44 | c:.5,.5,1.5 | | Contractors and cables are part of your security.
+S46 | i | | Stuxnet was built to be used once, on one target, in secret.
+S46 | c:.5,.5,1.5 | | But code does not stay where you put it.
+S31 | i | | Once it escaped, anyone could study it, copy it, and learn from it.
+S48 | s | | It was the first digital weapon the world saw.
+S48 | c:.5,.5,1.6 | | It will not be the last.
+S48 | i | | If you take only one thing from this story, take this.
+S48 | c:.5,.5,1.5 | | The most advanced attack in the world still started with something small, and human.
+S47 | i | | And the next time you pick up a lonely USB stick, remember: someone, somewhere, may have put it there on purpose.
+S47 | s | | If you liked this story, subscribe. Next, we look at another hack that fooled the world's smartest security teams.
