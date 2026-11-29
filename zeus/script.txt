@@ -1,12 +1,10 @@
 # img | mode | callout | narration      (img = Flow prompt number Z01..Z48; mode: s static, i push-in, o pull-out, p punch, c:cx,cy,z crop)
-Z32 | i | $3,000,000 REWARD | In two thousand fifteen, the United States put a three million dollar price on one man's head.
-Z32 | s | | Not a drug lord. Not a terrorist. A programmer.
-Z36 | s | | The FBI said it was the highest reward ever offered for an alleged cybercriminal.
-Z22 | i | | His creation had been quietly stealing from bank accounts for years.
-Z08 | s | | Its name was Zeus.
-Z05 | i | | Zeus did not break into banks. It waited for you to log in.
-Z07 | s | | Then it copied everything you typed, and used it to empty your account.
-Z29 | s | | This is the story of the malware that changed cybercrime, and the man accused of building it.
+Z32 | i | $3,000,000 BOUNTY | This man has a three million dollar bounty on his head. The FBI has not caught him.
+Z32 | c:.5,.4,1.5 | | He never fired a gun. He never walked into a bank. He wrote a program.
+Z47 | i | | A program that sat silently on ordinary computers, waiting for one moment: the moment you logged in to your bank.
+Z08 | s | | By the time anyone noticed, it had been used to steal hundreds of millions of dollars.
+Z22 | i | | And the strangest part? The day its creator tried to retire, he made everything worse.
+Z29 | s | | This is the story of Zeus, and the man accused of building it. Stay for the twist at the end.
 Z02 | i | | Picture a small business owner, somewhere in America, in two thousand nine.
 Z02 | c:.3,.5,1.5 | | Payroll is due on Friday. She opens her laptop and logs in to her bank, like always.
 Z07 | s | | Everything looks normal. The address is correct. The padlock is there.
@@ -63,6 +61,7 @@ Z08 | s | $70M STOLEN | The FBI said the ring stole about seventy million dollar
 Z08 | c:.7,.5,1.5 | $220M ATTEMPTED | And that it tried to steal around two hundred twenty million.
 Z20 | s | | But the mules and the money handlers were the easy part to catch.
 Z22 | i | | The author of Zeus was still out there.
+Z23 | i | | Remember that retirement? Here is where it goes very wrong.
 Z23 | s | OCTOBER 2010 | And that same month, Slavik made an announcement.
 Z23 | c:.5,.5,1.5 | | He was retiring from the Zeus business.
 Z23 | s | | He handed his source code to the author of another banking Trojan, called SpyEye.
@@ -75,6 +74,7 @@ Z25 | s | | Every aspiring criminal now had a ready-made bank robber.
 Z25 | c:.5,.5,1.5 | 545 VERSIONS | One researcher archive lists five hundred forty-five versions of Zeus.
 Z25 | s | | Names like Citadel and Panda Banker were built on its bones.
 Z04 | s | | Zeus the product died. Zeus the idea became immortal.
+Z25 | s | | But the leak was only the beginning. The next version was built to be unstoppable.
 Z26 | i | GAMEOVER ZEUS | Then came the most dangerous version of all: GameOver Zeus.
 Z26 | c:.5,.5,1.5 | | It appeared in late twenty eleven, and it did something different.
 Z13 | s | | Old botnets had a central command server. Take that down, and the botnet died.
@@ -108,6 +108,7 @@ Z36 | s | | Then the screen went quiet. No arrest. No extradition.
 Z35 | s | | The FBI believes he is still in Russia.
 Z35 | c:.6,.5,1.5 | | And Russia generally does not hand over its own citizens.
 Z35 | i | | So the man behind Zeus has never faced a US courtroom.
+Z37 | i | | And one of his old partners did end up in a US courtroom.
 Z37 | s | | But his former partners did.
 Z38 | i | | One of them was a Ukrainian man from Donetsk, known online as Tank.
 Z38 | c:.5,.6,1.4 | | Prosecutors say he helped run the Jabber Zeus crew.
@@ -127,6 +128,7 @@ Z25 | s | | And it showed that once code is leaked, you cannot take it back.
 Z25 | c:.5,.5,1.5 | | Banks changed too. They added stronger login checks and fraud detection.
 Z42 | i | | Many added second factors, like one-time codes sent to your phone.
 Z42 | c:.6,.5,1.5 | | But criminals adapted, and some Zeus descendants began stealing those codes as well.
+Z41 | i | | So what is the twist? It is that this was never really about one man.
 Z41 | s | | So what can you do?
 Z44 | i | UPDATE EVERYTHING | First, keep your system and browser updated. Zeus-style malware lives on old, unpatched software.
 Z03 | s | THINK BEFORE YOU CLICK | Second, treat unexpected attachments and links as hostile.
@@ -143,3 +145,4 @@ Z48 | i | | And somewhere, silently, a program was taking notes.
 Z48 | s | | One programmer wrote the code that started it all.
 Z48 | c:.5,.5,1.6 | | He is still wanted. His creation is still alive.
 Z48 | o | | The question is not whether the next Zeus is coming. It is whether you will notice.
+Z48 | s | | If you liked this story, subscribe. Next, we look at another hack that fooled the world's smartest security teams.
