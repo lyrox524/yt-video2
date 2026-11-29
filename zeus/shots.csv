@@ -1,0 +1,145 @@
+id,narration,kind,headline,lines,speech,img,mode,callout
+1,"In two thousand fifteen, the United States put a three million dollar price on one man's head.",,,,"In two thousand fifteen, the United States put a three million dollar price on one man's head.",Z32,i,"$3,000,000 REWARD"
+2,Not a drug lord. Not a terrorist. A programmer.,,,,Not a drug lord. Not a terrorist. A programmer.,Z32,s,
+3,The FBI said it was the highest reward ever offered for an alleged cybercriminal.,,,,The FBI said it was the highest reward ever offered for an alleged cybercriminal.,Z36,s,
+4,His creation had been quietly stealing from bank accounts for years.,,,,His creation had been quietly stealing from bank accounts for years.,Z22,i,
+5,Its name was Zeus.,,,,Its name was Zeus.,Z08,s,
+6,Zeus did not break into banks. It waited for you to log in.,,,,Zeus did not break into banks. It waited for you to log in.,Z05,i,
+7,"Then it copied everything you typed, and used it to empty your account.",,,,"Then it copied everything you typed, and used it to empty your account.",Z07,s,
+8,"This is the story of the malware that changed cybercrime, and the man accused of building it.",,,,"This is the story of the malware that changed cybercrime, and the man accused of building it.",Z29,s,
+9,"Picture a small business owner, somewhere in America, in two thousand nine.",,,,"Picture a small business owner, somewhere in America, in two thousand nine.",Z02,i,
+10,"Payroll is due on Friday. She opens her laptop and logs in to her bank, like always.",,,,"Payroll is due on Friday. She opens her laptop and logs in to her bank, like always.",Z02,"c:.3,.5,1.5",
+11,Everything looks normal. The address is correct. The padlock is there.,,,,Everything looks normal. The address is correct. The padlock is there.,Z07,s,
+12,"But a few hours later, the money is gone.",,,,"But a few hours later, the money is gone.",Z08,s,
+13,"Tens of thousands of dollars, sent to people she has never heard of.",,,,"Tens of thousands of dollars, sent to people she has never heard of.",Z08,"c:.7,.5,1.5",
+14,The bank did not get hacked. She did not give anyone her password.,,,,The bank did not get hacked. She did not give anyone her password.,Z04,s,
+15,Something was already living inside her computer.,,,,Something was already living inside her computer.,Z04,"c:.5,.5,1.6",
+16,Security researchers first spotted Zeus in two thousand seven.,,,,Security researchers first spotted Zeus in two thousand seven.,Z40,s,2007
+17,"It was a Trojan horse, a program that pretends to be harmless while it works against you.",,,,"It was a Trojan horse, a program that pretends to be harmless while it works against you.",Z40,"c:.3,.5,1.5",
+18,"Most victims got it the ordinary way: a booby-trapped email, or a poisoned website.",,,,"Most victims got it the ordinary way: a booby-trapped email, or a poisoned website.",Z03,i,
+19,One careless click on an attachment or a link was enough.,,,,One careless click on an attachment or a link was enough.,Z03,"c:.6,.4,1.5",
+20,"Once inside, Zeus hid itself and went quiet.",,,,"Once inside, Zeus hid itself and went quiet.",Z04,i,
+21,It did nothing that you could see. It just watched.,,,,It did nothing that you could see. It just watched.,Z47,s,
+22,"The simplest trick was keylogging, recording every key you press.",,,,"The simplest trick was keylogging, recording every key you press.",Z05,s,KEYLOGGING
+23,"Usernames, passwords, account numbers, typed in and copied out.",,,,"Usernames, passwords, account numbers, typed in and copied out.",Z05,"c:.5,.6,1.5",
+24,"The second trick was form grabbing. When you submitted a web form, Zeus grabbed a copy first.",,,,"The second trick was form grabbing. When you submitted a web form, Zeus grabbed a copy first.",Z06,i,FORM GRABBING
+25,"Even encrypted traffic did not help, because the theft happened inside your browser.",,,,"Even encrypted traffic did not help, because the theft happened inside your browser.",Z06,"c:.6,.5,1.5",
+26,"The third trick was the cleverest, and experts call it man in the browser.",,,,"The third trick was the cleverest, and experts call it man in the browser.",Z06,s,MAN-IN-THE-BROWSER
+27,"Zeus could add new fields to a real banking page, right on your screen.",,,,"Zeus could add new fields to a real banking page, right on your screen.",Z07,i,
+28,A box asking for your PIN. A box asking for your Social Security number.,,,,A box asking for your PIN. A box asking for your Social Security number.,Z07,"c:.5,.4,1.6",
+29,"The page looked genuine, because most of it was.",,,,"The page looked genuine, because most of it was.",Z07,s,
+30,"Some versions even watched for accounts with big balances, and alerted the criminals by chat message.",,,,"Some versions even watched for accounts with big balances, and alerted the criminals by chat message.",Z17,s,
+31,"In real time, they could see who was worth robbing.",,,,"In real time, they could see who was worth robbing.",Z17,"c:.7,.5,1.6",
+32,And the victims were not mostly giant banks.,,,,And the victims were not mostly giant banks.,Z09,i,
+33,"The FBI said the gang went after medium-sized companies, towns, and even churches.",,,,"The FBI said the gang went after medium-sized companies, towns, and even churches.",Z09,"c:.4,.6,1.5",
+34,"Places with real money, and weaker security.",,,,"Places with real money, and weaker security.",Z10,s,
+35,"A few thousand dollars at a time, so nobody sounded the alarm.",,,,"A few thousand dollars at a time, so nobody sounded the alarm.",Z10,"c:.6,.5,1.4",
+36,"Where did Zeus come from? Underground forums, where criminals sell tools to other criminals.",,,,"Where did Zeus come from? Underground forums, where criminals sell tools to other criminals.",Z11,i,
+37,"By two thousand nine, the Zeus kit was on sale for a few thousand dollars.",,,,"By two thousand nine, the Zeus kit was on sale for a few thousand dollars.",Z12,s,
+38,A point-and-click crime kit. No programming skills required.,,,,A point-and-click crime kit. No programming skills required.,Z12,"c:.5,.5,1.5",
+39,"Buy it, customize it, send it out, and wait.",,,,"Buy it, customize it, send it out, and wait.",Z12,s,
+40,"Every infected computer joined a network of zombie machines, called a botnet.",,,,"Every infected computer joined a network of zombie machines, called a botnet.",Z13,i,BOTNET
+41,The attacker controlled them all from one dashboard.,,,,The attacker controlled them all from one dashboard.,Z13,"c:.5,.5,1.5",
+42,"One person, thousands of computers, and a very simple business model.",,,,"One person, thousands of computers, and a very simple business model.",Z13,s,
+43,The programmer behind it went by the name Slavik.,,,,The programmer behind it went by the name Slavik.,Z22,s,
+44,"Another nickname, Monstr, appears in some reports. Others link him to lucky twelve three four five.",,,,"Another nickname, Monstr, appears in some reports. Others link him to lucky twelve three four five.",Z22,"c:.5,.4,1.5",
+45,Nobody in the underground knew his face.,,,,Nobody in the underground knew his face.,Z22,i,
+46,"He sold the toolkit, kept improving it, and stayed in the shadows.",,,,"He sold the toolkit, kept improving it, and stayed in the shadows.",Z11,s,
+47,But stealing money is only half the problem. Getting it out is the hard part.,,,,But stealing money is only half the problem. Getting it out is the hard part.,Z01,s,
+48,That is where money mules came in.,,,,That is where money mules came in.,Z14,i,MONEY MULES
+49,"Ordinary people, often recruited with a job offer, who agreed to receive stolen transfers.",,,,"Ordinary people, often recruited with a job offer, who agreed to receive stolen transfers.",Z14,"c:.5,.6,1.4",
+50,They opened accounts with fake names and fake documents.,,,,They opened accounts with fake names and fake documents.,Z15,s,
+51,"When the money landed, they took a commission, then wired the rest overseas.",,,,"When the money landed, they took a commission, then wired the rest overseas.",Z15,"c:.4,.6,1.5",
+52,"From the victim's account, to a mule's account, to bosses in Eastern Europe.",,,,"From the victim's account, to a mule's account, to bosses in Eastern Europe.",Z16,i,
+53,"By the time a bank noticed, the trail had already split in a dozen directions.",,,,"By the time a bank noticed, the trail had already split in a dozen directions.",Z16,"c:.7,.4,1.4",
+54,"In May two thousand nine, FBI agents in Omaha noticed a pattern.",,,,"In May two thousand nine, FBI agents in Omaha noticed a pattern.",Z18,i,
+55,"A string of strange banking transactions, all leading in the same direction.",,,,"A string of strange banking transactions, all leading in the same direction.",Z18,"c:.5,.5,1.5",
+56,That small thread became one of the biggest cybercrime investigations ever.,,,,That small thread became one of the biggest cybercrime investigations ever.,Z18,s,
+57,"It grew into a case with the United States, the United Kingdom, Ukraine, and the Netherlands.",,,,"It grew into a case with the United States, the United Kingdom, Ukraine, and the Netherlands.",Z21,i,
+58,"In October two thousand ten, the arrests began.",,,,"In October two thousand ten, the arrests began.",Z19,s,OCTOBER 2010
+59,"Ten people were arrested in New York, with more than a dozen others wanted.",,,,"Ten people were arrested in New York, with more than a dozen others wanted.",Z19,"c:.5,.5,1.5",
+60,Prosecutors said they used hundreds of fake-name accounts to receive millions of dollars.,,,,Prosecutors said they used hundreds of fake-name accounts to receive millions of dollars.,Z15,s,
+61,The FBI said the ring stole about seventy million dollars.,,,,The FBI said the ring stole about seventy million dollars.,Z08,s,$70M STOLEN
+62,And that it tried to steal around two hundred twenty million.,,,,And that it tried to steal around two hundred twenty million.,Z08,"c:.7,.5,1.5",$220M ATTEMPTED
+63,But the mules and the money handlers were the easy part to catch.,,,,But the mules and the money handlers were the easy part to catch.,Z20,s,
+64,The author of Zeus was still out there.,,,,The author of Zeus was still out there.,Z22,i,
+65,"And that same month, Slavik made an announcement.",,,,"And that same month, Slavik made an announcement.",Z23,s,OCTOBER 2010
+66,He was retiring from the Zeus business.,,,,He was retiring from the Zeus business.,Z23,"c:.5,.5,1.5",
+67,"He handed his source code to the author of another banking Trojan, called SpyEye.",,,,"He handed his source code to the author of another banking Trojan, called SpyEye.",Z23,s,
+68,Case closed? Hardly.,,,,Case closed? Hardly.,Z23,i,
+69,Investigators believe he kept working on a private version for a small circle.,,,,Investigators believe he kept working on a private version for a small circle.,Z22,"c:.4,.5,1.6",
+70,"Then, in twenty eleven, the Zeus source code leaked online.",,,,"Then, in twenty eleven, the Zeus source code leaked online.",Z24,i,2011: THE LEAK
+71,"Version two point zero point eight point nine, free for anyone to download.",,,,"Version two point zero point eight point nine, free for anyone to download.",Z24,"c:.5,.5,1.5",
+72,"Overnight, a product that cost thousands of dollars became free.",,,,"Overnight, a product that cost thousands of dollars became free.",Z25,i,
+73,Every aspiring criminal now had a ready-made bank robber.,,,,Every aspiring criminal now had a ready-made bank robber.,Z25,s,
+74,One researcher archive lists five hundred forty-five versions of Zeus.,,,,One researcher archive lists five hundred forty-five versions of Zeus.,Z25,"c:.5,.5,1.5",545 VERSIONS
+75,Names like Citadel and Panda Banker were built on its bones.,,,,Names like Citadel and Panda Banker were built on its bones.,Z25,s,
+76,Zeus the product died. Zeus the idea became immortal.,,,,Zeus the product died. Zeus the idea became immortal.,Z04,s,
+77,Then came the most dangerous version of all: GameOver Zeus.,,,,Then came the most dangerous version of all: GameOver Zeus.,Z26,i,GAMEOVER ZEUS
+78,"It appeared in late twenty eleven, and it did something different.",,,,"It appeared in late twenty eleven, and it did something different.",Z26,"c:.5,.5,1.5",
+79,"Old botnets had a central command server. Take that down, and the botnet died.",,,,"Old botnets had a central command server. Take that down, and the botnet died.",Z13,s,
+80,GameOver Zeus used a peer-to-peer design.,,,,GameOver Zeus used a peer-to-peer design.,Z26,s,PEER-TO-PEER
+81,"Infected computers passed commands to each other, with no single point to cut.",,,,"Infected computers passed commands to each other, with no single point to cut.",Z26,"c:.3,.5,1.5",
+82,It was a botnet with no head to chop off.,,,,It was a botnet with no head to chop off.,Z26,i,
+83,"In March twenty twelve, Microsoft and its partners took down dozens of Zeus botnets.",,,,"In March twenty twelve, Microsoft and its partners took down dozens of Zeus botnets.",Z28,s,MARCH 2012
+84,It helped. It did not end it.,,,,It helped. It did not end it.,Z27,s,
+85,"That same year, US prosecutors in Omaha filed bank fraud conspiracy charges over the Jabber Zeus gang.",,,,"That same year, US prosecutors in Omaha filed bank fraud conspiracy charges over the Jabber Zeus gang.",Z20,s,2012
+86,The man charged was the programmer himself: Evgeniy Mikhailovich Bogachev.,,,,The man charged was the programmer himself: Evgeniy Mikhailovich Bogachev.,Z20,"c:.5,.5,1.6",
+87,"Remember, these are charges. He has never been convicted in a US court.",,,,"Remember, these are charges. He has never been convicted in a US court.",Z22,s,
+88,But the evidence painted a picture of a man who was doing very well.,,,,But the evidence painted a picture of a man who was doing very well.,Z33,i,
+89,"According to the FBI, he liked boating, and was believed to travel the Black Sea coast.",,,,"According to the FBI, he liked boating, and was believed to travel the Black Sea coast.",Z33,"c:.6,.5,1.4",
+90,"His last known home was a resort town called Anapa, in Russia.",,,,"His last known home was a resort town called Anapa, in Russia.",Z34,s,"ANAPA, RUSSIA"
+91,He was also reported to own property in Krasnodar.,,,,He was also reported to own property in Krasnodar.,Z34,"c:.5,.5,1.5",
+92,"Meanwhile, GameOver Zeus kept growing.",,,,"Meanwhile, GameOver Zeus kept growing.",Z29,i,
+93,By two thousand fourteen it had infected more than one million computers.,,,,By two thousand fourteen it had infected more than one million computers.,Z29,"c:.5,.5,1.5","1,000,000+ INFECTIONS"
+94,US officials linked it to more than one hundred million dollars in losses.,,,,US officials linked it to more than one hundred million dollars in losses.,Z30,s,$100M+ LOSSES
+95,"And it was also used to spread ransomware, a program that locks your files until you pay.",,,,"And it was also used to spread ransomware, a program that locks your files until you pay.",Z31,i,CRYPTOLOCKER
+96,"Victims did not just lose money. They lost their photos, their work, their memories.",,,,"Victims did not just lose money. They lost their photos, their work, their memories.",Z31,"c:.5,.5,1.5",
+97,"In June two thousand fourteen, law enforcement struck back with Operation Tovar.",,,,"In June two thousand fourteen, law enforcement struck back with Operation Tovar.",Z27,i,OPERATION TOVAR
+98,"The FBI, Europol, and police in many countries worked together.",,,,"The FBI, Europol, and police in many countries worked together.",Z27,"c:.5,.5,1.5",
+99,"They seized servers, redirected infected computers, and cut the botnet's lifeline.",,,,"They seized servers, redirected infected computers, and cut the botnet's lifeline.",Z28,s,
+100,It was one of the largest coordinated cyber takedowns of its time.,,,,It was one of the largest coordinated cyber takedowns of its time.,Z28,"c:.6,.4,1.5",
+101,"And the same day, Bogachev was formally charged in Pittsburgh.",,,,"And the same day, Bogachev was formally charged in Pittsburgh.",Z21,s,
+102,Conspiracy. Computer hacking. Wire fraud. Bank fraud. Money laundering.,,,,Conspiracy. Computer hacking. Wire fraud. Bank fraud. Money laundering.,Z20,s,
+103,He was added to the FBI's Cyber Most Wanted list.,,,,He was added to the FBI's Cyber Most Wanted list.,Z36,i,
+104,Eight months later came the reward.,,,,Eight months later came the reward.,Z32,i,FEBRUARY 2015
+105,"Three million dollars, for information leading to his arrest or conviction.",,,,"Three million dollars, for information leading to his arrest or conviction.",Z32,"c:.5,.5,1.5",$3 MILLION
+106,Then the screen went quiet. No arrest. No extradition.,,,,Then the screen went quiet. No arrest. No extradition.,Z36,s,
+107,The FBI believes he is still in Russia.,,,,The FBI believes he is still in Russia.,Z35,s,
+108,And Russia generally does not hand over its own citizens.,,,,And Russia generally does not hand over its own citizens.,Z35,"c:.6,.5,1.5",
+109,So the man behind Zeus has never faced a US courtroom.,,,,So the man behind Zeus has never faced a US courtroom.,Z35,i,
+110,But his former partners did.,,,,But his former partners did.,Z37,s,
+111,"One of them was a Ukrainian man from Donetsk, known online as Tank.",,,,"One of them was a Ukrainian man from Donetsk, known online as Tank.",Z38,i,
+112,Prosecutors say he helped run the Jabber Zeus crew.,,,,Prosecutors say he helped run the Jabber Zeus crew.,Z38,"c:.5,.6,1.4",
+113,He was on the FBI's Cyber Most Wanted list.,,,,He was on the FBI's Cyber Most Wanted list.,Z17,s,
+114,"Then, in twenty twenty-two, he was arrested in Switzerland.",,,,"Then, in twenty twenty-two, he was arrested in Switzerland.",Z37,i,
+115,He was extradited to the United States in twenty twenty-three.,,,,He was extradited to the United States in twenty twenty-three.,Z37,"c:.5,.5,1.5",
+116,"In February twenty twenty-four, he pleaded guilty.",,,,"In February twenty twenty-four, he pleaded guilty.",Z39,s,
+117,"In July, a federal court in Nebraska sentenced him to nine years in prison.",,,,"In July, a federal court in Nebraska sentenced him to nine years in prison.",Z39,i,
+118,And ordered him to pay seventy-three million dollars in restitution.,,,,And ordered him to pay seventy-three million dollars in restitution.,Z39,"c:.5,.5,1.5",$73M RESTITUTION
+119,Prosecutors also tied him to a later malware family called IcedID.,,,,Prosecutors also tied him to a later malware family called IcedID.,Z31,s,
+120,One IcedID-linked ransomware attack cost a Vermont hospital more than thirty million dollars.,,,,One IcedID-linked ransomware attack cost a Vermont hospital more than thirty million dollars.,Z31,"c:.5,.5,1.4",
+121,Doctors lost systems. Patients lost services for over two weeks.,,,,Doctors lost systems. Patients lost services for over two weeks.,Z31,s,
+122,"That is the legacy of Zeus. Not one hack, but a whole industry.",,,,"That is the legacy of Zeus. Not one hack, but a whole industry.",Z40,i,
+123,It taught criminals that the weakest link is not the bank. It is you.,,,,It taught criminals that the weakest link is not the bank. It is you.,Z40,"c:.5,.5,1.4",
+124,It proved that stealing through the browser can beat strong encryption.,,,,It proved that stealing through the browser can beat strong encryption.,Z40,s,
+125,"And it showed that once code is leaked, you cannot take it back.",,,,"And it showed that once code is leaked, you cannot take it back.",Z25,s,
+126,Banks changed too. They added stronger login checks and fraud detection.,,,,Banks changed too. They added stronger login checks and fraud detection.,Z25,"c:.5,.5,1.5",
+127,"Many added second factors, like one-time codes sent to your phone.",,,,"Many added second factors, like one-time codes sent to your phone.",Z42,i,
+128,"But criminals adapted, and some Zeus descendants began stealing those codes as well.",,,,"But criminals adapted, and some Zeus descendants began stealing those codes as well.",Z42,"c:.6,.5,1.5",
+129,So what can you do?,,,,So what can you do?,Z41,s,
+130,"First, keep your system and browser updated. Zeus-style malware lives on old, unpatched software.",,,,"First, keep your system and browser updated. Zeus-style malware lives on old, unpatched software.",Z44,i,UPDATE EVERYTHING
+131,"Second, treat unexpected attachments and links as hostile.",,,,"Second, treat unexpected attachments and links as hostile.",Z03,s,THINK BEFORE YOU CLICK
+132,"If a message creates urgency, slow down.",,,,"If a message creates urgency, slow down.",Z03,"c:.5,.5,1.5",
+133,"Third, use a hardware security key where you can. A stolen password is useless without it.",,,,"Third, use a hardware security key where you can. A stolen password is useless without it.",Z45,i,SECURITY KEY
+134,"Fourth, check the transaction details your bank shows you.",,,,"Fourth, check the transaction details your bank shows you.",Z43,s,
+135,"If you did not make it, call the number on the back of your card.",,,,"If you did not make it, call the number on the back of your card.",Z43,"c:.5,.5,1.5",
+136,"And if you run a business, require two people to approve large transfers.",,,,"And if you run a business, require two people to approve large transfers.",Z46,s,
+137,"Confirm any change in payment details by phone, using a number you already trust.",,,,"Confirm any change in payment details by phone, using a number you already trust.",Z46,"c:.6,.5,1.5",
+138,None of this is glamorous. All of it works.,,,,None of this is glamorous. All of it works.,Z41,i,
+139,The scariest thing about Zeus was how ordinary it looked.,,,,The scariest thing about Zeus was how ordinary it looked.,Z47,s,
+140,A normal website. A normal login. A normal day.,,,,A normal website. A normal login. A normal day.,Z47,"c:.5,.5,1.5",
+141,"And somewhere, silently, a program was taking notes.",,,,"And somewhere, silently, a program was taking notes.",Z48,i,
+142,One programmer wrote the code that started it all.,,,,One programmer wrote the code that started it all.,Z48,s,
+143,He is still wanted. His creation is still alive.,,,,He is still wanted. His creation is still alive.,Z48,"c:.5,.5,1.6",
+144,The question is not whether the next Zeus is coming. It is whether you will notice.,,,,The question is not whether the next Zeus is coming. It is whether you will notice.,Z48,o,

@@ -1,0 +1,48 @@
+Z01 A hooded silhouette at a desk in a dark room lit only by glowing monitors, back to the viewer.
+Z02 A small business owner at a bright office desk logging in to online banking on a laptop, calm morning, coffee cup beside her.
+Z03 A glowing email envelope with a fishing hook hanging from it above a laptop.
+Z04 Inside a computer: a tiny glowing malicious program with an eye hiding among circuit traces, cross-section view.
+Z05 A keyboard with ghostly translucent hands above it copying each pressed key as floating glowing letters (no readable text).
+Z06 A browser window where an extra form box is being slipped into a bank webpage by a dark hand reaching through the screen.
+Z07 A bank login page with a faint second transparent layer on top stealing the typed data, mirror-like duplicate.
+Z08 Coins and banknotes streaming out of a laptop screen into a dark swirling void.
+Z09 A small town church and town hall at dusk with faint digital glowing lines running toward them from the horizon.
+Z10 A small shop storefront with a closed sign, worried owner standing inside under a single lamp at night.
+Z11 An underground online marketplace: hooded silhouettes around glowing monitors, stacks of coins, neon blue light.
+Z12 A crimeware toolkit shown as a software box with a price tag shape, sitting on a dark table under a spotlight.
+Z13 A botnet: hundreds of small infected computers connected by glowing lines to one central dark node, top-down view.
+Z14 Money mules: silhouettes of people carrying bags walking toward ATMs on a night street.
+Z15 Stack of fake ID cards, passports and bank cards on a table with a magnifying glass.
+Z16 A world map with glowing arrows flowing from Eastern Europe to banks in the United States and Europe.
+Z17 A smartphone showing a glowing bell notification beside a laptop bank balance, a criminal silhouette watching.
+Z18 Investigators at an evidence board with a map, photos and red strings, midwestern US office at night.
+Z19 Agents leading handcuffed suspects out of a building in a night raid, flashing lights.
+Z20 Scales of justice with a gavel and stack of case files, dark courtroom.
+Z21 A video wall with four country maps (USA, UK, Ukraine, Netherlands) linked by glowing lines, police coordination center.
+Z22 A faceless silhouette of a man standing behind frosted glass, blurred, with code reflections on the glass.
+Z23 Two silhouetted hands passing a USB drive across a dark table, a glow between them.
+Z24 A cracked vault with lines of code pouring out of it like water, spreading across the floor.
+Z25 One glowing virus shape multiplying into hundreds of copies with slight variations, spreading across the frame.
+Z26 A decentralized peer-to-peer mesh network of nodes, all equal, no central node, glowing blue.
+Z27 Server racks wrapped in glowing padlock chains, seized by agents, sirens in the background.
+Z28 A tech lab where a world map of botnets is being cut with a glowing blade of light, analysts at screens.
+Z29 A world map covered with a million glowing red dots, an overwhelmed dashboard.
+Z30 A bank vault open, banknotes flying out, a mountain of money behind it, dark dramatic light.
+Z31 A computer screen locked by a big padlock with a countdown ring, a frightened user in the foreground (no text).
+Z32 A wanted-poster silhouette with a faceless head and a large star-shaped reward emblem, no text.
+Z33 A yacht on the Black Sea at sunset, luxury, silhouette of a figure on deck far away.
+Z34 A Russian seaside resort town coastline with boats and cranes, soft evening light.
+Z35 A globe with a pin on Russia, a long shadow, an empty chair in front of it.
+Z36 A cyber most-wanted screen wall with a grid of silhouettes and one highlighted, dark control room.
+Z37 A silhouette in handcuffs at an airport terminal, two officers beside him, rainy windows.
+Z38 An Eastern European city skyline at night with neon lights, a lone figure walking in the foreground.
+Z39 A federal courthouse interior, a gavel striking, a judge's bench in warm light.
+Z40 An abstract glowing timeline strip with milestone nodes from left to right, a virus icon growing along it.
+Z41 A shield protecting a laptop, glowing blue, attackers' arrows bouncing off.
+Z42 A smartphone showing a one-time code with a hand hesitating above it, a faint shadow behind.
+Z43 A person carefully checking a bank transaction list on a laptop with a magnifying glass, calm.
+Z44 A laptop installing an update, a glowing progress ring, a patch icon sealing a crack.
+Z45 A hardware security key plugged into a laptop, glowing blue, a lock opening.
+Z46 A phone call confirming a large transfer: two people at separate desks, a verified checkmark symbol between them.
+Z47 A person typing at home unaware, a ghostly figure standing behind them, eerie green-blue light.
+Z48 A lone laptop in a dark room, the login screen glowing, a cursor blinking, a faint hooded silhouette in the reflection.

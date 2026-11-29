@@ -1,0 +1,145 @@
+# img | mode | callout | narration      (img = Flow prompt number Z01..Z48; mode: s static, i push-in, o pull-out, p punch, c:cx,cy,z crop)
+Z32 | i | $3,000,000 REWARD | In two thousand fifteen, the United States put a three million dollar price on one man's head.
+Z32 | s | | Not a drug lord. Not a terrorist. A programmer.
+Z36 | s | | The FBI said it was the highest reward ever offered for an alleged cybercriminal.
+Z22 | i | | His creation had been quietly stealing from bank accounts for years.
+Z08 | s | | Its name was Zeus.
+Z05 | i | | Zeus did not break into banks. It waited for you to log in.
+Z07 | s | | Then it copied everything you typed, and used it to empty your account.
+Z29 | s | | This is the story of the malware that changed cybercrime, and the man accused of building it.
+Z02 | i | | Picture a small business owner, somewhere in America, in two thousand nine.
+Z02 | c:.3,.5,1.5 | | Payroll is due on Friday. She opens her laptop and logs in to her bank, like always.
+Z07 | s | | Everything looks normal. The address is correct. The padlock is there.
+Z08 | s | | But a few hours later, the money is gone.
+Z08 | c:.7,.5,1.5 | | Tens of thousands of dollars, sent to people she has never heard of.
+Z04 | s | | The bank did not get hacked. She did not give anyone her password.
+Z04 | c:.5,.5,1.6 | | Something was already living inside her computer.
+Z40 | s | 2007 | Security researchers first spotted Zeus in two thousand seven.
+Z40 | c:.3,.5,1.5 | | It was a Trojan horse, a program that pretends to be harmless while it works against you.
+Z03 | i | | Most victims got it the ordinary way: a booby-trapped email, or a poisoned website.
+Z03 | c:.6,.4,1.5 | | One careless click on an attachment or a link was enough.
+Z04 | i | | Once inside, Zeus hid itself and went quiet.
+Z47 | s | | It did nothing that you could see. It just watched.
+Z05 | s | KEYLOGGING | The simplest trick was keylogging, recording every key you press.
+Z05 | c:.5,.6,1.5 | | Usernames, passwords, account numbers, typed in and copied out.
+Z06 | i | FORM GRABBING | The second trick was form grabbing. When you submitted a web form, Zeus grabbed a copy first.
+Z06 | c:.6,.5,1.5 | | Even encrypted traffic did not help, because the theft happened inside your browser.
+Z06 | s | MAN-IN-THE-BROWSER | The third trick was the cleverest, and experts call it man in the browser.
+Z07 | i | | Zeus could add new fields to a real banking page, right on your screen.
+Z07 | c:.5,.4,1.6 | | A box asking for your PIN. A box asking for your Social Security number.
+Z07 | s | | The page looked genuine, because most of it was.
+Z17 | s | | Some versions even watched for accounts with big balances, and alerted the criminals by chat message.
+Z17 | c:.7,.5,1.6 | | In real time, they could see who was worth robbing.
+Z09 | i | | And the victims were not mostly giant banks.
+Z09 | c:.4,.6,1.5 | | The FBI said the gang went after medium-sized companies, towns, and even churches.
+Z10 | s | | Places with real money, and weaker security.
+Z10 | c:.6,.5,1.4 | | A few thousand dollars at a time, so nobody sounded the alarm.
+Z11 | i | | Where did Zeus come from? Underground forums, where criminals sell tools to other criminals.
+Z12 | s | | By two thousand nine, the Zeus kit was on sale for a few thousand dollars.
+Z12 | c:.5,.5,1.5 | | A point-and-click crime kit. No programming skills required.
+Z12 | s | | Buy it, customize it, send it out, and wait.
+Z13 | i | BOTNET | Every infected computer joined a network of zombie machines, called a botnet.
+Z13 | c:.5,.5,1.5 | | The attacker controlled them all from one dashboard.
+Z13 | s | | One person, thousands of computers, and a very simple business model.
+Z22 | s | | The programmer behind it went by the name Slavik.
+Z22 | c:.5,.4,1.5 | | Another nickname, Monstr, appears in some reports. Others link him to lucky twelve three four five.
+Z22 | i | | Nobody in the underground knew his face.
+Z11 | s | | He sold the toolkit, kept improving it, and stayed in the shadows.
+Z01 | s | | But stealing money is only half the problem. Getting it out is the hard part.
+Z14 | i | MONEY MULES | That is where money mules came in.
+Z14 | c:.5,.6,1.4 | | Ordinary people, often recruited with a job offer, who agreed to receive stolen transfers.
+Z15 | s | | They opened accounts with fake names and fake documents.
+Z15 | c:.4,.6,1.5 | | When the money landed, they took a commission, then wired the rest overseas.
+Z16 | i | | From the victim's account, to a mule's account, to bosses in Eastern Europe.
+Z16 | c:.7,.4,1.4 | | By the time a bank noticed, the trail had already split in a dozen directions.
+Z18 | i | | In May two thousand nine, FBI agents in Omaha noticed a pattern.
+Z18 | c:.5,.5,1.5 | | A string of strange banking transactions, all leading in the same direction.
+Z18 | s | | That small thread became one of the biggest cybercrime investigations ever.
+Z21 | i | | It grew into a case with the United States, the United Kingdom, Ukraine, and the Netherlands.
+Z19 | s | OCTOBER 2010 | In October two thousand ten, the arrests began.
+Z19 | c:.5,.5,1.5 | | Ten people were arrested in New York, with more than a dozen others wanted.
+Z15 | s | | Prosecutors said they used hundreds of fake-name accounts to receive millions of dollars.
+Z08 | s | $70M STOLEN | The FBI said the ring stole about seventy million dollars.
+Z08 | c:.7,.5,1.5 | $220M ATTEMPTED | And that it tried to steal around two hundred twenty million.
+Z20 | s | | But the mules and the money handlers were the easy part to catch.
+Z22 | i | | The author of Zeus was still out there.
+Z23 | s | OCTOBER 2010 | And that same month, Slavik made an announcement.
+Z23 | c:.5,.5,1.5 | | He was retiring from the Zeus business.
+Z23 | s | | He handed his source code to the author of another banking Trojan, called SpyEye.
+Z23 | i | | Case closed? Hardly.
+Z22 | c:.4,.5,1.6 | | Investigators believe he kept working on a private version for a small circle.
+Z24 | i | 2011: THE LEAK | Then, in twenty eleven, the Zeus source code leaked online.
+Z24 | c:.5,.5,1.5 | | Version two point zero point eight point nine, free for anyone to download.
+Z25 | i | | Overnight, a product that cost thousands of dollars became free.
+Z25 | s | | Every aspiring criminal now had a ready-made bank robber.
+Z25 | c:.5,.5,1.5 | 545 VERSIONS | One researcher archive lists five hundred forty-five versions of Zeus.
+Z25 | s | | Names like Citadel and Panda Banker were built on its bones.
+Z04 | s | | Zeus the product died. Zeus the idea became immortal.
+Z26 | i | GAMEOVER ZEUS | Then came the most dangerous version of all: GameOver Zeus.
+Z26 | c:.5,.5,1.5 | | It appeared in late twenty eleven, and it did something different.
+Z13 | s | | Old botnets had a central command server. Take that down, and the botnet died.
+Z26 | s | PEER-TO-PEER | GameOver Zeus used a peer-to-peer design.
+Z26 | c:.3,.5,1.5 | | Infected computers passed commands to each other, with no single point to cut.
+Z26 | i | | It was a botnet with no head to chop off.
+Z28 | s | MARCH 2012 | In March twenty twelve, Microsoft and its partners took down dozens of Zeus botnets.
+Z27 | s | | It helped. It did not end it.
+Z20 | s | 2012 | That same year, US prosecutors in Omaha filed bank fraud conspiracy charges over the Jabber Zeus gang.
+Z20 | c:.5,.5,1.6 | | The man charged was the programmer himself: Evgeniy Mikhailovich Bogachev.
+Z22 | s | | Remember, these are charges. He has never been convicted in a US court.
+Z33 | i | | But the evidence painted a picture of a man who was doing very well.
+Z33 | c:.6,.5,1.4 | | According to the FBI, he liked boating, and was believed to travel the Black Sea coast.
+Z34 | s | ANAPA, RUSSIA | His last known home was a resort town called Anapa, in Russia.
+Z34 | c:.5,.5,1.5 | | He was also reported to own property in Krasnodar.
+Z29 | i | | Meanwhile, GameOver Zeus kept growing.
+Z29 | c:.5,.5,1.5 | 1,000,000+ INFECTIONS | By two thousand fourteen it had infected more than one million computers.
+Z30 | s | $100M+ LOSSES | US officials linked it to more than one hundred million dollars in losses.
+Z31 | i | CRYPTOLOCKER | And it was also used to spread ransomware, a program that locks your files until you pay.
+Z31 | c:.5,.5,1.5 | | Victims did not just lose money. They lost their photos, their work, their memories.
+Z27 | i | OPERATION TOVAR | In June two thousand fourteen, law enforcement struck back with Operation Tovar.
+Z27 | c:.5,.5,1.5 | | The FBI, Europol, and police in many countries worked together.
+Z28 | s | | They seized servers, redirected infected computers, and cut the botnet's lifeline.
+Z28 | c:.6,.4,1.5 | | It was one of the largest coordinated cyber takedowns of its time.
+Z21 | s | | And the same day, Bogachev was formally charged in Pittsburgh.
+Z20 | s | | Conspiracy. Computer hacking. Wire fraud. Bank fraud. Money laundering.
+Z36 | i | | He was added to the FBI's Cyber Most Wanted list.
+Z32 | i | FEBRUARY 2015 | Eight months later came the reward.
+Z32 | c:.5,.5,1.5 | $3 MILLION | Three million dollars, for information leading to his arrest or conviction.
+Z36 | s | | Then the screen went quiet. No arrest. No extradition.
+Z35 | s | | The FBI believes he is still in Russia.
+Z35 | c:.6,.5,1.5 | | And Russia generally does not hand over its own citizens.
+Z35 | i | | So the man behind Zeus has never faced a US courtroom.
+Z37 | s | | But his former partners did.
+Z38 | i | | One of them was a Ukrainian man from Donetsk, known online as Tank.
+Z38 | c:.5,.6,1.4 | | Prosecutors say he helped run the Jabber Zeus crew.
+Z17 | s | | He was on the FBI's Cyber Most Wanted list.
+Z37 | i | | Then, in twenty twenty-two, he was arrested in Switzerland.
+Z37 | c:.5,.5,1.5 | | He was extradited to the United States in twenty twenty-three.
+Z39 | s | | In February twenty twenty-four, he pleaded guilty.
+Z39 | i | | In July, a federal court in Nebraska sentenced him to nine years in prison.
+Z39 | c:.5,.5,1.5 | $73M RESTITUTION | And ordered him to pay seventy-three million dollars in restitution.
+Z31 | s | | Prosecutors also tied him to a later malware family called IcedID.
+Z31 | c:.5,.5,1.4 | | One IcedID-linked ransomware attack cost a Vermont hospital more than thirty million dollars.
+Z31 | s | | Doctors lost systems. Patients lost services for over two weeks.
+Z40 | i | | That is the legacy of Zeus. Not one hack, but a whole industry.
+Z40 | c:.5,.5,1.4 | | It taught criminals that the weakest link is not the bank. It is you.
+Z40 | s | | It proved that stealing through the browser can beat strong encryption.
+Z25 | s | | And it showed that once code is leaked, you cannot take it back.
+Z25 | c:.5,.5,1.5 | | Banks changed too. They added stronger login checks and fraud detection.
+Z42 | i | | Many added second factors, like one-time codes sent to your phone.
+Z42 | c:.6,.5,1.5 | | But criminals adapted, and some Zeus descendants began stealing those codes as well.
+Z41 | s | | So what can you do?
+Z44 | i | UPDATE EVERYTHING | First, keep your system and browser updated. Zeus-style malware lives on old, unpatched software.
+Z03 | s | THINK BEFORE YOU CLICK | Second, treat unexpected attachments and links as hostile.
+Z03 | c:.5,.5,1.5 | | If a message creates urgency, slow down.
+Z45 | i | SECURITY KEY | Third, use a hardware security key where you can. A stolen password is useless without it.
+Z43 | s | | Fourth, check the transaction details your bank shows you.
+Z43 | c:.5,.5,1.5 | | If you did not make it, call the number on the back of your card.
+Z46 | s | | And if you run a business, require two people to approve large transfers.
+Z46 | c:.6,.5,1.5 | | Confirm any change in payment details by phone, using a number you already trust.
+Z41 | i | | None of this is glamorous. All of it works.
+Z47 | s | | The scariest thing about Zeus was how ordinary it looked.
+Z47 | c:.5,.5,1.5 | | A normal website. A normal login. A normal day.
+Z48 | i | | And somewhere, silently, a program was taking notes.
+Z48 | s | | One programmer wrote the code that started it all.
+Z48 | c:.5,.5,1.6 | | He is still wanted. His creation is still alive.
+Z48 | o | | The question is not whether the next Zeus is coming. It is whether you will notice.
